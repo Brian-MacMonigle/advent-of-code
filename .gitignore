@@ -1,2 +1,8 @@
 *.pdb
 *.exe
+
+# build
+target
+
+# day inputs
+**/input.txt
