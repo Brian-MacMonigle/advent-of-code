@@ -28,4 +28,16 @@ fn main() {
     let total = first * second * third;
 
     println!("Total: {}", total);
+
+    entries.reverse();
+
+    let (last, second, third) = (
+        entries.pop().expect("First entry").0,
+        entries.pop().expect("Second entry").0,
+        entries.pop().expect("Third entry").0,
+    );
+
+    let total = last * second * third;
+
+    println!("Rev Total: {}", total);
 }
